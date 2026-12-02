@@ -11,12 +11,11 @@ O recurso deve ter os campos `marca` e `modelo`. O MockAPI gera o campo `id` aut
 
 ## Configuração
 
-1. Crie um projeto no MockAPI e adicione um recurso chamado `computadores`.
-2. Copie a URL completa do endpoint do recurso. Ela normalmente tem o formato `https://<project-id>.mockapi.io/api/v1/computadores`.
-3. Crie `.env.local` na raiz e configure:
+1. Crie um projeto no MockAPI e adicione um recurso chamado `computador`.
+2. Crie `.env.local` na raiz e configure a URL do recurso:
 
    ```env
-   NEXT_PUBLIC_MOCKAPI_URL=https://<project-id>.mockapi.io/api/v1/computadores
+   NEXT_PUBLIC_MOCKAPI_URL=https://6b109cc11d9340df4e95d178.mockapi.io/computador
    ```
 
 4. Instale as dependências e inicie o servidor local:
@@ -33,8 +32,7 @@ O recurso deve ter os campos `marca` e `modelo`. O MockAPI gera o campo `id` aut
 O workflow `.github/workflows/deploy.yml` publica automaticamente no GitHub Pages quando há um push para `main`.
 
 1. Nas configurações do repositório, em **Settings → Pages**, selecione **GitHub Actions** como fonte de publicação.
-2. Em **Settings → Secrets and variables → Actions → Variables**, crie a variável `NEXT_PUBLIC_MOCKAPI_URL` com a URL completa do recurso `computadores`.
-3. Faça push para `main` ou execute manualmente o workflow **Deploy to GitHub Pages** na aba **Actions**.
+2. Faça push para `main` ou execute manualmente o workflow **Deploy to GitHub Pages** na aba **Actions**.
 
 Após o workflow concluir, o site estará disponível em `https://1nata1.github.io/ProvaWeb/`.
 
