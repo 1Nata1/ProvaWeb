@@ -27,14 +27,13 @@ O recurso deve ter os campos `marca` e `modelo`. O MockAPI gera o campo `id` aut
 
    Acesse [http://localhost:3000](http://localhost:3000).
 
-## Produção no GitHub Pages
+## Produção na Vercel
 
-O workflow `.github/workflows/deploy.yml` publica automaticamente no GitHub Pages quando há um push para `main`.
+1. Importe `1Nata1/ProvaWeb` na [Vercel](https://vercel.com/new).
+2. Em **Environment Variables**, configure `NEXT_PUBLIC_MOCKAPI_URL` com `https://6b109cc11d9340df4e95d178.mockapi.io/computador`.
+3. Faça o deploy. A Vercel detecta Next.js e publica automaticamente a cada push para `main`.
 
-1. Nas configurações do repositório, em **Settings → Pages**, selecione **GitHub Actions** como fonte de publicação.
-2. Faça push para `main` ou execute manualmente o workflow **Deploy to GitHub Pages** na aba **Actions**.
-
-Após o workflow concluir, o site estará disponível em `https://1nata1.github.io/ProvaWeb/`.
+A mesma variável está no `.env.example` para facilitar a configuração local.
 
 Para executar uma build de produção localmente:
 
